@@ -1,0 +1,14 @@
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\bin\Debug\net9.0\sistema-hospedagem-bootcamp.exe
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\bin\Debug\net9.0\sistema-hospedagem-bootcamp.deps.json
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\bin\Debug\net9.0\sistema-hospedagem-bootcamp.runtimeconfig.json
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\bin\Debug\net9.0\sistema-hospedagem-bootcamp.dll
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\bin\Debug\net9.0\sistema-hospedagem-bootcamp.pdb
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\obj\Debug\net9.0\sistema-hospedagem-bootcamp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\obj\Debug\net9.0\sistema-hospedagem-bootcamp.AssemblyInfoInputs.cache
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\obj\Debug\net9.0\sistema-hospedagem-bootcamp.AssemblyInfo.cs
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\obj\Debug\net9.0\sistema-hospedagem-bootcamp.csproj.CoreCompileInputs.cache
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\obj\Debug\net9.0\sistema-hospedagem-bootcamp.dll
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\obj\Debug\net9.0\refint\sistema-hospedagem-bootcamp.dll
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\obj\Debug\net9.0\sistema-hospedagem-bootcamp.pdb
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\obj\Debug\net9.0\sistema-hospedagem-bootcamp.genruntimeconfig.cache
+C:\Users\julia\OneDrive\Documentos\Projetos\sistema-hospedagem-bootcamp\obj\Debug\net9.0\ref\sistema-hospedagem-bootcamp.dll
